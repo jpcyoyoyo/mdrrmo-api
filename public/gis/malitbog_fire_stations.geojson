@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","name":"malitbog_fire_stations","source":"OpenStreetMap contributors (ODbL), map.osm export, clipped to Malitbog","features":[{"type":"Feature","properties":{"name":"Malitbog Fire Station","type":"fire_station","barangay":"Pasil","osm_id":"way/246360865"},"geometry":{"type":"Point","coordinates":[124.998258,10.162858]}}]}

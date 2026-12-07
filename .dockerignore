@@ -1,0 +1,5 @@
+.git
+.env
+*.md
+sql/
+test-db.php
