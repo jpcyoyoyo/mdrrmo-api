@@ -15,7 +15,7 @@ try {
 }
 json_out([
     'success'  => true,
-    'message'  => 'Malitbog MDRRMO API is running.',
+    'message'  => 'Bato MDRRMO API is running.',
     'database' => $database,
     'postgis'  => $postgis,
 ]);

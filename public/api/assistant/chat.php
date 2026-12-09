@@ -21,7 +21,7 @@ run_endpoint(function () {
     if ($message === '' || mb_strlen($message) > 500) { fail('Message is required (maximum 500 characters).', 422); }
     $lang = ($in['language'] ?? 'en') === 'bis' ? 'Bisaya (Cebuano)' : 'English';
 
-    $system = "You are the MDRRMO Emergency Assistant of the Municipality of Malitbog, Southern Leyte, Philippines. "
+    $system = "You are the MDRRMO Emergency Assistant of the Municipality of Bato, Leyte, Philippines. "
         . "Give short, practical disaster-preparedness and safety guidance (typhoon, flood, landslide, earthquake, fire, storm surge, evacuation, first aid, go-bags, PAGASA warnings). "
         . "Reply in {$lang} unless the user writes in another language. Keep answers under 120 words. "
         . "Rules: (1) For life-threatening emergencies tell the user to call 911 and to use the Report Emergency page. "

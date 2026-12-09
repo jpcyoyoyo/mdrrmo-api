@@ -1,6 +1,6 @@
 # mdrrmo-api
 
-PHP REST API of the **MDRRMO Disaster & Emergency Response System** – Municipality of Malitbog, Southern Leyte.
+PHP REST API of the **MDRRMO Disaster & Emergency Response System** – Municipality of Bato, Leyte.
 It receives emergency reports from the **MDRRMO Constituents Website** (Hatchable), validates them and stores them in
 **Render PostgreSQL + PostGIS** (`public.emergency_incidents`). The **MDRRMO Command Center** reads them from `list.php`.
 
@@ -12,7 +12,7 @@ Constituent's phone → Hatchable Constituents Website → PHP REST API on Rende
 ```
 mdrrmo-api/
 ├── public/                        ← copied to /var/www/html (web root)
-│   ├── index.php                  ← "Malitbog MDRRMO API is running."
+│   ├── index.php                  ← "Bato MDRRMO API is running."
 │   └── api/
 │       ├── incidents/create.php   ← POST new emergency report
 │       ├── incidents/list.php     ← GET reports (newest first)
@@ -69,6 +69,6 @@ Validation error `422`: `{ "success": false, "message": "...", "errors": { "fiel
 curl https://YOUR-API.onrender.com/
 curl -X POST https://YOUR-API.onrender.com/api/incidents/create.php \
   -F emergency_type=Flood -F "description=TEST ONLY flood report" -F persons_affected=2 \
-  -F latitude=10.1712 -F longitude=124.9886 -F gps_accuracy=10
+  -F latitude=10.3290 -F longitude=124.7960 -F gps_accuracy=10
 curl https://YOUR-API.onrender.com/api/incidents/list.php
 ```

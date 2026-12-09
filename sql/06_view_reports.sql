@@ -14,9 +14,9 @@ SELECT
 FROM public.emergency_incidents
 ORDER BY reported_at DESC;
 
--- Spatial example: reports within 1 km of the Malitbog Municipal Hall
+-- Spatial example: reports within 1 km of the Bato Municipal Hall
 SELECT incident_id, emergency_type,
-       ROUND(ST_Distance(geom::geography, ST_SetSRID(ST_MakePoint(125.00268838, 10.15831211), 4326)::geography)) AS meters_away
+       ROUND(ST_Distance(geom::geography, ST_SetSRID(ST_MakePoint(124.790727, 10.327729), 4326)::geography)) AS meters_away
 FROM public.emergency_incidents
-WHERE ST_DWithin(geom::geography, ST_SetSRID(ST_MakePoint(125.00268838, 10.15831211), 4326)::geography, 1000)
+WHERE ST_DWithin(geom::geography, ST_SetSRID(ST_MakePoint(124.790727, 10.327729), 4326)::geography, 1000)
 ORDER BY meters_away;
